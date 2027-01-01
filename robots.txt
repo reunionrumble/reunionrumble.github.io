@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reunionrumble.github.io/sitemap.xml
